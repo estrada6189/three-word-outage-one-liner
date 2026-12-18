@@ -7,7 +7,7 @@ defaulting to /output/entry.txt.
 
 import os
 
-LINE = "Deploy Deleted Users (WHERE clause was optional)"
+LINE = "Deploy Deleted Users (12,000 rows, WHERE was optional)"
 
 
 def main() -> None:
